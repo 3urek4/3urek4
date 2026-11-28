@@ -1,15 +1,18 @@
-# 👾 Hi, 3urek4 Here  
+```bash
+$ whoami
+3urek4 — cybersecurity researcher
+building AI × security tools and agents as leverage
+hunting OSS vulnerabilities and shipping upstream hardening fixes
 
-> “Script Ahead, Code Behind.”  
-> — [RednaxelaFX](https://github.com/RednaxelaFX)
+$ echo $FOCUS
+AI × Security · Vulnerability Research · Open-Source Security
+```
 
-<!--
-![3urek4's GitHub stats](https://github-readme-stats-git-masterrstaa-rickstaa.vercel.app/api?username=3urek4&count_private=true&show_icons=true&theme=tokyonight)  
-[![Top Langs](https://github-readme-stats-git-masterrstaa-rickstaa.vercel.app/api/top-langs/?username=3urek4&layout=compact&theme=tokyonight)](https://github.com/anuraghazra/github-readme-stats)
--->
+<p align="center">
+  「<samp><strong>Build agents that hunt; ship fixes that last.</strong></samp>」
+</p>
 
-### 🧠 About Me
-- 🎓 CS graduate exploring the world of **Cybersecurity**  
-- 💻 Former **Java Backend Engineer**, now **Cybersecurity Rookie**, focusing on **Pentesting**, **Web Security**  
-- 🧩 I love solving real-world problems through **Code, Logic, and Curiosity**
-- 📫 **Reach me**: [Email](mailto:2676391467@qq.com)  
+<p align="center">
+  <a href="https://3urek4.me">Blog</a> ·
+  <a href="mailto:3urek4kwok@gmail.com">Email</a>
+</p>
